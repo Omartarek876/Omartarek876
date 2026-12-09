@@ -5,6 +5,24 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Tarek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-tarek-495ba6217)
 [![GitHub](https://img.shields.io/badge/GitHub-Omartarek876-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Omartarek876)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Omartarek876&show_icons=true&theme=github_dark_dimmed&hide_border=true&rank_icon=github">
+    <img width="467" alt="Omar Tarek's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Omartarek876&show_icons=true&theme=default&hide_border=true&rank_icon=github&bg_color=F6F8FA">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Omartarek876&layout=compact&theme=github_dark_dimmed&hide_border=true&langs_count=6">
+    <img width="300" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Omartarek876&layout=compact&theme=default&hide_border=true&langs_count=6&bg_color=F6F8FA">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Omartarek876&hide_border=true&background=22272E&stroke=539BF5&ring=539BF5&fire=539BF5&currStreakNum=ADBAC7&sideNums=ADBAC7&currStreakLabel=539BF5&sideLabels=ADBAC7&dates=768390">
+    <img width="495" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Omartarek876&hide_border=true&background=F6F8FA&stroke=0969DA&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=1F2328&dates=59636E">
+  </picture>
+</p>
+
 ## About Me
 
 I’m an ISTQB-certified Software Test Automation Engineer with experience in software quality assurance across manual and automation testing. During internships at Giza Systems and Valeo, I contributed to requirements analysis, test design and execution, defect reporting and verification, regression testing, and collaboration with QA and development teams.
