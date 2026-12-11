@@ -44,6 +44,7 @@ I use AI tools to support test design, automation scripting, and debugging, and 
 
 ## Featured Projects
 
+- [EcoQA](https://github.com/Omartarek876/EcoQA) — Reusable Selenium and TestNG framework for e-commerce sites: plug-and-play page templates, Allure reporting, configurable retries and GitHub Actions CI.
 - [E2E_AutomationTesting_WITH_CI](https://github.com/Omartarek876/E2E_AutomationTesting_WITH_CI) — Modular Java automation testing with reusable page objects and GitHub Actions CI execution.
 - [API_Testing](https://github.com/Omartarek876/API_Testing) — Postman API test suites with automated JavaScript assertions across positive and negative scenarios.
 - [Embedded_Systems_Projects](https://github.com/Omartarek876/Embedded_Systems_Projects) — Embedded projects across C, C++, Assembly, and Python, from ATmega32 drivers to AUTOSAR, robots, and security systems.
